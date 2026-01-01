@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Арбузный Магнат</title>
+    <style>
+        /* Основные настройки и шрифты */
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap');
+
+        :root {
+            --bg-color: #050a05; /* Почти черный */
+            --card-bg: #0f1f12; /* Темно-зеленый */
+            --melon-green: #00ff55; /* Неоновый зеленый */
+            --melon-red: #ff4d6d; /* Неоновый розовый/красный */
+            --text-color: #e0e0e0;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            background-image: radial-gradient(circle at 50% 50%, #1a331a 0%, #050a05 100%);
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Контейнер профиля */
+        .container {
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Карточка */
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #1f3b24;
+            border-radius: 20px;
+            padding: 40px 20px;
+            box-shadow: 0 0 20px rgba(0, 255, 85, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Декоративные семечки на фоне */
+        .seed {
+            position: absolute;
+            width: 8px;
+            height: 12px;
+            background-color: black;
+            border-radius: 50%;
+            opacity: 0.2;
+            transform: rotate(45deg);
+        }
+        .s1 { top: 10%; left: 10%; }
+        .s2 { top: 80%; left: 85%; }
+        .s3 { top: 40%; right: 10%; transform: rotate(-45deg); }
+        .s4 { bottom: 15%; left: 20%; transform: rotate(-15deg); }
+
+        /* Аватар */
+        .avatar-frame {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--melon-green), var(--card-bg));
+            padding: 4px; /* Толщина рамки */
+            box-shadow: 0 0 15px var(--melon-green);
+        }
+
+        .avatar {
+            width: 100%;
+            height: 100%;
+            background-color: #000;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 60px;
+            overflow: hidden;
+        }
+
+        /* Тексты */
+        h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            background: linear-gradient(90deg, var(--melon-green), #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 10px rgba(0, 255, 85, 0.3);
+        }
+
+        .bio {
+            margin-top: 10px;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #a0bba5;
+            margin-bottom: 30px;
+        }
+
+        /* Кнопка */
+        .btn {
+            display: block;
+            background-color: transparent;
+            border: 2px solid var(--melon-red);
+            color: var(--melon-red);
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 10;
+        }
+
+        .btn:hover {
+            background-color: var(--melon-red);
+            color: #000;
+            box-shadow: 0 0 20px rgba(255, 77, 109, 0.6);
+            transform: translateY(-2px);
+        }
+
+        .btn span {
+            margin-right: 8px;
+        }
+
+        /* Футер */
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #445546;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <div class="seed s1"></div>
+            <div class="seed s2"></div>
+            <div class="seed s3"></div>
+            <div class="seed s4"></div>
+
+            <div class="avatar-frame">
+                <div class="avatar">
+                    🍉
+                </div>
+            </div>
+
+            <h1>Арбузный Магнат</h1>
+            <p class="bio">
+                Крупнейший поставщик сочного настроения.<br>
+                Опт, розница и эксклюзивные сорта.<br>
+                <b>Сладко. Темно. Элитно.</b>
+            </p>
+
+            <a href="https://t.me/pashokkkkkkkkkkkkkkkkkkkkkkkkkkk" class="btn" target="_blank">
+                <span>💬</span> Связаться в Telegram
+            </a>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Watermelon Industries
+        </div>
+    </div>
+
+</body>
+</html>
